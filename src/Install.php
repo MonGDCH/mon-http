@@ -24,10 +24,7 @@ class Install
      *
      * @var array
      */
-    protected static $file_relation = [
-        'install/fpm.php'   => 'public/index.php',
-        'install/http.php'  => 'bin/http.php',
-    ];
+    protected static $file_relation = [];
 
     /**
      * 移动的文件夹

@@ -1,5 +1,4 @@
 <?php
-
 /*
 |--------------------------------------------------------------------------
 | Session配置文件
@@ -7,6 +6,8 @@
 | 定义Session配置
 |
 */
+
+declare(strict_types=1);
 
 return [
     // workerman session驱动

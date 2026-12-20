@@ -7,6 +7,8 @@
 |
 */
 
+declare(strict_types=1);
+
 return [
     // 是否启用节流请求
     'enable'                        => false,
